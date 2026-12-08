@@ -1,0 +1,9 @@
+﻿runname,hab_file,res_file,minarea,thr,metapatch,metadist
+AJ,habitat\AJ_habcode1_nodata9999.tif,resistance\Resistance_AJ.tif,4,3000,,
+PG,habitat\PG_habcode1_nodata9999.tif,resistance\Resistance_PG.tif,1,1000,,
+EM,habitat\EM_habcode1_nodata9999.tif,resistance\Resistance_EM.tif,0.1,236,,
+LN,habitat\LN_habcode1_nodata9999.tif,resistance\Resistance_LN.tif,0.2,515,,
+CN,habitat\CN_habcode1_nodata9999.tif,resistance\Resistance_CN.tif,4.13,2000,,
+PH,habitat\PH_habcode1_nodata9999.tif,resistance\Resistance_PH.tif,14,5000,,
+CB,habitat\CB_habcode1_nodata9999.tif,resistance\Resistance_CB.tif,34,6000,,
+PB,habitat\PB_habcode1_nodata9999.tif,resistance\Resistance_PB.tif,100,8600,,
