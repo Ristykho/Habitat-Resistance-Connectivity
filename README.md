@@ -15,6 +15,7 @@ Generating maps
 The mapplot script can be used to generate and export maps of the connectivity results.
 
 Required files and software
+
 Please create a working directory containing the following files:
 Graphab2.8.8.jar (make sure Java is installed and running)
 Habitat and resistance layer.xlsx
@@ -22,18 +23,23 @@ params.csv
 The R scripts
 
 Alternative workflow:
+
 If you prefer not to run the processes separately, you can use input-outputconnectivity_6oct.R, which combines the input preparation and output connectivity processes into a single workflow.
 
 Sensitivity Analysis Workflow
 
 Defining parameters
+
 Set up the parameter combinations in params_sensitivity.xlsx.
 
 Running sensitivity analysis
+
 Run the sensitivity analysis script. You can modify the code as needed to accommodate the connectivity metrics you intend to use.
 
 Plotting species results
+
 Generate plots for all species to compare the sensitivity analysis results.
 
 Visualising summary results
+
 Generate summary visualisations to present the overall sensitivity analysis results.
