@@ -1,23 +1,36 @@
-Please see the file included in the github:
+Please refer to the files included in the GitHub repository.
 
-For creating Graph Connectivity:
+Graph Connectivity Workflow
 
-1. 1_building habitat_resistance.R is defined as creating habitat and resistance layer with the resolution 10M that are based from LULC. You need to have LULC as input and spreadsheet that define habitat and resistance layer files. This will extract habitat and resistance folder
+Creating habitat and resistance layers
+The script 1_building habitat_resistance.R is used to create habitat and resistance layers at a 10 m resolution based on the Land Use and Land Cover (LULC) data. You will need the LULC raster as input, along with the Excel spreadsheet defining the habitat and resistance layer parameters. The script will generate the habitat and resistance layer folders.
 
-2. 2_Graph connectivity can be run after habitat and resistance layer created with params.csv that defined the threshold already
+Running Graph Connectivity
+Once the habitat and resistance layers have been created, you can run the 2_Graph connectivity script. This script uses params.csv, which contains the predefined threshold parameters for the connectivity analysis.
 
-3. mapplot can be created to extract maps.
+Generating maps
+The mapplot script can be used to generate and export maps of the connectivity results.
 
-Please create the workspace with this data:
-Graphab2.8.8.jar (make sure you have Java running as well)
+Required files and software
+Please create a working directory containing the following files:
+Graphab2.8.8.jar (make sure Java is installed and running)
 Habitat and resistance layer.xlsx
 params.csv
-R scripts
+The R scripts
 
-If you do not want to separate the process, we have include the input-output connectivity process in input-outputconnectivity_6oct.R
+Alternative workflow:
+If you prefer not to run the processes separately, you can use input-outputconnectivity_6oct.R, which combines the input preparation and output connectivity processes into a single workflow.
 
-For sensitivity analysis:
-1. Please create parameter in the params_sensitivity.xlsx
-2. Run sensitivity analysis, changed the code as you wish for the metric you will be used
-3. Plot all species
-4. Visualize summaries
+Sensitivity Analysis Workflow
+
+Defining parameters
+Set up the parameter combinations in params_sensitivity.xlsx.
+
+Running sensitivity analysis
+Run the sensitivity analysis script. You can modify the code as needed to accommodate the connectivity metrics you intend to use.
+
+Plotting species results
+Generate plots for all species to compare the sensitivity analysis results.
+
+Visualising summary results
+Generate summary visualisations to present the overall sensitivity analysis results.
