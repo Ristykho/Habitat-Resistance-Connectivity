@@ -3,12 +3,15 @@ Please refer to the files included in the GitHub repository.
 Graph Connectivity Workflow
 
 Creating habitat and resistance layers
+
 The script 1_building habitat_resistance.R is used to create habitat and resistance layers at a 10 m resolution based on the Land Use and Land Cover (LULC) data. You will need the LULC raster as input, along with the Excel spreadsheet defining the habitat and resistance layer parameters. The script will generate the habitat and resistance layer folders.
 
 Running Graph Connectivity
+
 Once the habitat and resistance layers have been created, you can run the 2_Graph connectivity script. This script uses params.csv, which contains the predefined threshold parameters for the connectivity analysis.
 
 Generating maps
+
 The mapplot script can be used to generate and export maps of the connectivity results.
 
 Required files and software
